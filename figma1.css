@@ -1,0 +1,436 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'poppins',sans-serif;
+    
+}
+p{
+    font-family: 'roboto', sans-serif;
+    font-size: 1rem;
+     line-height: 1.8rem;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+.full-cont{
+    background-color: black;
+    width: 100%;
+}
+.container{
+     max-width: 1140px;  
+     width: 90%;
+    margin-inline: auto;
+}
+.flex{
+    display: flex;
+    align-items: center;
+}
+ul{
+    list-style: none;
+}
+.hover-link{
+     color: black;
+}
+.hover-link:hover{
+
+}
+h3{
+    color: #4d4d4d;
+}
+h2{
+    color: #4d4d4d;
+}
+h1{
+    color: #4d4d4d;
+}
+p{
+    color: #4d4d4d;
+
+
+}
+
+
+     /* navbar start */
+     .main-nav{
+        justify-content: space-between;
+        margin-top: 20px;
+     }
+.company-logo img{
+    width:144px ;
+}
+.nav-links{
+    flex-basis: 730px;  
+}
+.nav-links ul{
+    justify-content: end;
+    gap: 40px;
+}
+
+.primary-button{
+    background-color: #4caf47;
+    border-radius: 6px;
+    font-weight: 300;
+    color: white !important;
+    padding: 10px 10px;
+    box-shadow: 0 0 2px ;
+}
+.secondary-button{
+border: 0.5px solid silver;
+border-radius: 6px;
+font-weight: 300;
+color: #4caf47;
+padding: 10px 10px;
+}
+/* navbar end  */
+
+
+
+/* header start  */
+header{
+    padding: 50px 20px 0 ;
+}
+.header-section{
+    align-content: center;
+    gap: 50px;
+}
+.header-left{
+    max-width: 40vw;
+    
+}
+
+.header-right h1 {
+    margin-top: 20px;
+}
+  /* h1  */
+.lesson{
+    color: #4d4d4d;
+    font-weight:700;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.from{
+    color: #4caf4f;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.site{
+    color: #717171;
+}
+.primary-button{
+    margin: 32px 0;
+
+}
+.header-right img{
+    width: 391px;
+    height: 407px;
+}
+
+.dots-img {
+text-align: center; }  
+ 
+ /* companies section  */
+ .companies-section{
+    margin-top: 50px;
+    margin-bottom: 50px;
+
+ }
+ .our{
+    color: #4d4d4d;
+    text-align: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+
+    
+ }
+ .fortune{
+    color: #717171;
+    text-align: center;
+    margin-bottom: 16px;
+ }
+ /* logo  */
+.logos{
+    justify-content: space-between;
+}
+.logo{
+    height: 48px;
+}
+
+/* feature  */
+.features-section{
+    text-align: center;
+    
+}
+ 
+.manage{
+    color:#4d4d4d;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+}
+.manage2{
+    color:#4d4d4d;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-top: 10px;
+}
+    .features-area{
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 40px;
+        margin-top: 20px;
+    }
+
+.features-card{
+    flex-direction: column;
+    gap: 5px;
+    width: 30%;
+}
+
+/* <!-- big feature section  */
+
+.big-feature-container{
+    gap: 30px;
+}
+.feature-desc{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+}
+/* helping  */
+
+.helping{
+margin-top: 20px;
+margin-bottom: 50px;
+
+}
+.dolor{
+    font-size: 15px;
+    line-height: 1.3rem;
+}
+.h2help{
+    color: #4caf47;
+}
+ /* right  */
+
+ .hel-img2 {
+    padding-left: 15px;
+    
+ }
+ .helping-bui{
+flex-direction:column ;
+gap: 30px;
+ }
+ .helping-bui2{
+    flex-direction:column ;
+    gap: 30px;
+     }
+     .helping-section{
+        justify-content: space-evenly;
+        
+     }
+.for-flex{
+    flex-direction: row;
+}
+
+
+/* airpord sec  */
+
+.airpod-container{
+    margin-top: 60px;
+    margin-bottom: 60px;
+    gap: 78px;
+}
+
+ .big-img{
+    width: 326px;
+    height: 326px;
+} 
+.tim{
+    color: #4caf47;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+  .airpod-p{
+    font-size: 2;
+    line-height: 1.5;
+  }
+  .airpod-logo{
+    justify-content: space-between;
+  }
+  .airpod-p2{
+    font-size: 2;
+    margin-bottom: 10px;
+  }
+  .airpod-h4{
+    color: #4caf47;
+  }
+  .airpod-arrow{
+    margin-left: 15px;
+  }
+
+
+  /* second last  */
+
+ /* up  */
+  .second-last{
+    flex-direction: column;
+  }
+.second-last-up{
+    flex-direction: column;
+}
+.second-caring{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 35px;
+margin-bottom: 15px;
+}
+.second-the{
+    line-height: 1.3;
+    text-align: center
+}
+
+/* down  */
+.second-last{
+    margin-bottom: 200px;
+}
+.seconslast-parent{
+    margin-top: 20px;
+    
+    gap: 20px;
+}
+.secondlast-img{
+    text-align: center;
+    width: 368px;
+    height: 286px;
+    position: relative; 
+    
+    img{
+        position: absolute; 
+        top: 10px;
+        left:10px;
+        z-index: -1;
+    }
+    
+}
+.for-border{
+    border: 1px solid white;
+    border-radius: 5px; 
+    background: #f5f7fa;
+    width: 317px;
+    height: 176px;
+    margin-left: 36px;
+    margin-top: 230px;
+    line-height: 5;
+}
+.for-border p{
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+
+/* end heading  */
+.end-heading {
+    flex-direction: column;
+}
+.end-heading h1{
+    font-size: 60px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* footer sec  */
+.footer-sec{
+    display: flex;
+    justify-content: space-around;
+    /* height: 328px; */
+}
+.nexent{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    line-height: 100px;
+    margin-left: 90px;
+}
+.footer-p{
+    color: #f5f7fa;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 10;
+}
+.footer-icon{
+flex-direction: row;
+gap: 40px;
+color:#f5f7fa ;
+margin-top: 30px;
+}
+
+/* 2 */
+.f-company{
+    margin-top: 70px;
+    margin-bottom: 50px;
+    margin-left: 100px;
+    
+}
+.footer-com{
+    margin-bottom: 10px;
+    color: #f5f7fa;
+}
+.f-company p{
+    color: #f5f7fa;
+    
+}
+.f-company input{
+    height: 40PX;
+    background-color:#8d8f96;
+     width: 255px;
+     border-radius: 12px;
+} 
+ 
+.f-company input::placeholder{
+    color: #fff;
+    padding-left: 20px;
+    font-size: 17px;
+    font-style: italic;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
